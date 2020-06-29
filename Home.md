@@ -1,7 +1,0 @@
-# Processing Order
-1. https://www.covid19math.net/zip.php?delete=1 
-2. https://www.covid19math.net/errors.php
-3. https://www.covid19math.net/zip.php
-4. https://www.covid19math.net/zipcode.php?zip=21208&auto=1
-5. https://www.covid19math.net/errors.php
-6. https://www.covid19math.net/facilities.php

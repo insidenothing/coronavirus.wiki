@@ -1,10 +1,8 @@
-# Processing Order
-1. https://www.covid19math.net/apis.php?run=1
-2. https://www.covid19math.net/zip.php?delete=1 
-3. https://www.covid19math.net/errors.php
-4. https://www.covid19math.net/zip.php?run=1
-5. https://www.covid19math.net/florida_zip.php?run=1
-6. https://www.covid19math.net/virginia_zip.php?run=1
-7. https://www.covid19math.net/zipcode.php?zip=21208&auto=1
-8. https://www.covid19math.net/errors.php
-9. https://www.covid19math.net/facilities.php
+# Every Day
+1. MD - https://www.covid19math.net/zip.php?run=1
+2. FL - https://www.covid19math.net/florida_zip.php?run=1
+3. VA - https://www.covid19math.net/virginia_zip.php?run=1
+4. Find Active / Trend - https://www.covid19math.net/zipcode.php?zip=21208&auto=1
+
+# Wednesdays
+5. https://www.covid19math.net/facilities.php

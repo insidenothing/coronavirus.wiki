@@ -4,4 +4,4 @@
 2. https://www.covid19math.net/index.php?global_date=2020-06-19
 * Florida - Supply Date and Cache ID
 1. http://covid19math.net/apis.php?debug=25
-2. https://www.covid19math.net/zip.php?global_date=2020-06-19&id=2446534
+2. https://www.covid19math.net/admin/florida_zip.php?global_date=2020-07-04&id=1112

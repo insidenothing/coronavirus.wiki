@@ -1,4 +1,5 @@
 # Run Links in Order - Starting from the oldest date first
+## CACHE IDs HERE https://www.covid19math.net/apis.php
 * Maryland - Supply Date and Format Used in the API Data
 * Test File https://www.covid19math.net/zipcode.php?zip=21093
 1. https://www.covid19math.net/zip.php?date=2020-06-19&date_formatted=total06_19_2020

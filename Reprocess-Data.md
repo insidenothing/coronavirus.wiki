@@ -19,4 +19,5 @@
 
 
 # Various Cleanup SQL
-* SELECT * FROM `coronavirus_facility` where zip_code = '0' order by Facility_Name
+* SELECT * FROM coronavirus_facility where zip_code = '0' order by Facility_Name
+* update coronavirus_zip set change_percentage_time = ''

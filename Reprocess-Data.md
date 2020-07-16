@@ -11,3 +11,6 @@
 * VDH - Supply Cache ID
 * Test File https://www.covid19math.net/zipcode.php?zip=24018
 1. https://www.covid19math.net/admin/virginia_zip.php?id=1121&run=1
+
+# Various Cleanup SQL
+* SELECT * FROM `coronavirus_facility` where zip_code = '0' order by Facility_Name

@@ -13,6 +13,11 @@
 * Test File https://www.covid19math.net/zipcode.php?zip=24018
 1. https://www.covid19math.net/admin/virginia_zip.php?id=1121&run=1
 
+* NY - Supply Cache ID
+* Test File https://www.covid19math.net/zipcode.php?zip=10023
+1. https://www.covid19math.net/admin/new_york_zip.php?id=1121&run=1
+
+
 * MD Facilities - Supply 2 Cache IDs
 * Test at https://www.covid19math.net/facilities_list.php
 1. https://www.covid19math.net/admin/facilities.php?id=[api23]&id2=[api24]

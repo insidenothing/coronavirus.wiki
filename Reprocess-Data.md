@@ -11,7 +11,8 @@
 
 * VDH - Supply Cache ID
 * Test File https://www.covid19math.net/zipcode.php?zip=24018
-1. https://www.covid19math.net/admin/virginia_zip.php?id=1121&run=1
+1. Reload Cache https://www.covid19math.net/apis.php?refill=43&date=2020-07-26&url=https://data.virginia.gov/resource/8bkr-zfqv.json?report_date=2020-07-26T00:00:00.000
+2. https://www.covid19math.net/admin/virginia_zip.php?id=1121&run=1
 
 * NY - Supply Date and Cache ID
 * Test File https://www.covid19math.net/zipcode.php?zip=10023
